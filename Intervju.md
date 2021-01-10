@@ -47,6 +47,36 @@ Naziv teme: "Aplikacija za upravljanje knjižarom"
 > > 	   Za izvještaj po artiklima: prikazati sve artikle sa osnovnim informacijama
 27. Treba li se praviti izvještaj samo za trenutni dan/mjesec/godinu ili treba omoguciti unos datuma (za dnevni izv.), mjeseca (za mjesecni izv.), godine(za godišnji izv.) i na osnovu unosa praviti izvještaj?
 
+Odgovori na pitanja:
+
+1. Da, potrebno je omogućiti login i registraciju.
+2. Administrator dodaje nove zaposlenike i njihove accounte. Kreira im account unoseći ime, prezime, poziciju, username, email i password. Radnici nakon predatih pristupnih podataka mogu mijenjati svoj password.
+3. Da.
+4. Da, odredite određene kategorije artikala koji su mogu nalaziti u knjižari.
+5. Osim predloženih podataka, dodati još informaciju o kategoriji artikla.
+6. Da, kada se radi o knjigama, dodajte predložene informacije.
+7. 
+8. Da, potrebno je dodati izmjenu i brisanje artikla.
+9. Šifra se može sastojati samo od brojeva.
+10. Da, šifra se povećava prilikom svakog unosa.
+11. Ukoliko je to potrebno, da.
+12. Barkod je obavezan prilikom unosa artikla.
+13. Jedan barkod odgovara isključivo jednom artiklu.
+14. Da.
+15. Implementirajte predložene funkcionalnosti. Dodajte i opciju da kada se "proda" određeni artikal, da se smanji njegova količina.
+16. Potrebno je vršiti filtriranje artikala. Neka ono bude po predloženim filterima.
+17. Izradu računa možete vršiti u vidu printanja izvještaja.
+18. Za dodavanje artikla na račun potrebno je unijeti barkod, šifru ili naziv artikla. 
+19. Moguće je promijeniti količinu jednog artikla unesenog na račun ili eventualno obrisati uneseni artikal.
+20. Da.
+21. Da.
+22. Da, potrebno je kontrolisati količinu artikala.
+23. Plaćanje ograničite usključivo na gotovinu, zbog mogućih komplikacija u vezi sa drugačijim načinom plaćanja.
+24. Da.
+25. Možete prikazati predložene izvještaje.
+26. Potrebno je prikazati predložene informacije.
+27. Ovo ostavljam Vama na izbor.
+
 
 
 
